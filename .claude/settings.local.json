@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Program Files\\\\REAPER\")",
+      "Bash(git clone:*)",
+      "WebSearch",
+      "WebFetch(domain:reaperaccessibility.com)",
+      "WebFetch(domain:forums.cockos.com)",
+      "WebFetch(domain:osara.reaperaccessibility.com)",
+      "WebFetch(domain:reaper.blog)",
+      "Bash(cmd /c \"dir D:\\\\Program Files\\\\REAPER\")",
+      "Bash(cmd /c:*)",
+      "Bash(reg query:*)",
+      "Bash(findstr:*)",
+      "Bash(where:*)",
+      "WebFetch(domain:www.sws-extension.org)",
+      "WebFetch(domain:promixacademy.com)",
+      "WebFetch(domain:www.asoundeffect.com)",
+      "WebFetch(domain:www.kvraudio.com)",
+      "WebFetch(domain:digital.eca.ed.ac.uk)",
+      "WebFetch(domain:jakeduffieaudio.com)",
+      "WebFetch(domain:music.tutsplus.com)",
+      "WebFetch(domain:wiki.cockos.com)",
+      "WebFetch(domain:untidymusic.com)",
+      "WebFetch(domain:www.reapertips.com)",
+      "WebFetch(domain:www.soundonsound.com)",
+      "WebFetch(domain:www.daviddumaisaudio.com)",
+      "Bash(wc:*)"
+    ]
+  }
+}

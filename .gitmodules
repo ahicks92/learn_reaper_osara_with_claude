@@ -1,0 +1,3 @@
+[submodule "osara_repo"]
+	path = osara_repo
+	url = https://github.com/jcsteh/osara
