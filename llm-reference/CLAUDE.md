@@ -6,7 +6,7 @@ DAW with OSARA screen reader accessibility. Load files as needed for context.
 ## Quick Lookup Guide
 
 - **Keyboard shortcuts:** `osara/osara-readme.md` (definitive), `reaper-accessibility-wiki/shortcut-key-list.md`
-- **User's actual bindings:** `user-config/reaper-kb.ini` (may differ from OSARA defaults)
+- snapshot of default bindings after an install `user-config/reaper-kb.ini`
 - **Editing workflows:** `reaper-accessibility-wiki/basic-editing.md`
 - **FX/plugins:** `reaper-accessibility-wiki/working-with-fx.md`
 - **Export/render:** `reaper-official/render-options.md`, `reaper-official/batch-export-guide.md`
@@ -23,6 +23,9 @@ DAW with OSARA screen reader accessibility. Load files as needed for context.
 | `osara-default-keymap.ini` | Raw OSARA default keymap for Windows (reaper-kb.ini format). |
 
 ### user-config/ -- User's Actual Reaper Configuration
+
+***IMPORTANT***: these are defaults extracted from a fresh install, **NOT** dynamic.
+
 | File | Description |
 |------|-------------|
 | `reaper-kb.ini` | User's actual keyboard shortcuts (~27k lines, may include custom bindings). |
@@ -69,8 +72,6 @@ DAW with OSARA screen reader accessibility. Load files as needed for context.
 ## Context Notes
 
 - User is blind, uses NVDA screen reader with OSARA.
-- Programmer with synthesis coding background.
-- Has Sonniss GDC bundles, knows Zapsplat.
 - OSARA key map is active. All shortcuts assume OSARA key map.
 - SWS/S&M extension is installed.
 - Reaper config at `C:\Users\YOUR_USERNAME\AppData\Roaming\REAPER\`.
