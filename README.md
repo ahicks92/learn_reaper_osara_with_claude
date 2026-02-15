@@ -5,6 +5,8 @@
 Pick a folder. Either use git or GitHub to get this repo in that folder. Open Claude Code in that folder. Ask about
 Reaper.
 
+This uses submodules. Clone with --recursive if you do this via the CLI.
+
 You will need OSARA and SWS. CLAUDE.md files also assume NVDA.
 
 I have tested this with Opus 4.6. It is also probably well below your expertise if you already know Reaper well. See
